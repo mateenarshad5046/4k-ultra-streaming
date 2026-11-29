@@ -2735,3 +2735,13 @@ main,
     }
 }
 
+
+@media (max-width: 1180px) and (min-width: 769px) {
+    .main-nav ul {
+        gap: 18px;
+    }
+    .main-nav a {
+        font-size: 14px;
+    }
+}
+
